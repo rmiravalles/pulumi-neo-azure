@@ -1,0 +1,3 @@
+name: pulumi-neo-azure-demo
+runtime: python
+description: Azure + Pulumi Neo demo
